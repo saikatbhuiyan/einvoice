@@ -1,7 +1,7 @@
 /**
  * SSLCommerz's v4 HTTP API, credentials passed per call (each organization has its own store).
  * Documented at https://developer.sslcommerz.com/doc/v4/; response shapes below were confirmed
- * against the public sandbox (see docs/phase-5a-sslcommerz-payments-plan.md).
+ * against the public sandbox (see docs/08-invoicing/plans/phase-5a-sslcommerz-payments-plan.md).
  *
  * Framework-free on purpose: PaymentService decides what an answer means; this only talks HTTP.
  */

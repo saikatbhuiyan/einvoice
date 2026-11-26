@@ -7,7 +7,7 @@
 # on every fresh boot. This script is the one-time, idempotent alternative: run it whenever you
 # have real Google OAuth credentials, against a realm that's already up.
 #
-# Prerequisites (see docs/google-identity-provider-setup.md for the full walkthrough):
+# Prerequisites (see docs/01-identity-keycloak/plans/03-google-identity-provider-setup.md for the full walkthrough):
 #   1. A Google Cloud project with an OAuth consent screen configured.
 #   2. An OAuth 2.0 Client ID (type "Web application") with this authorized redirect URI:
 #        <KEYCLOAK_PUBLIC_BASE_URL>/realms/<realm>/broker/google/endpoint

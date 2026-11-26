@@ -1,7 +1,7 @@
 // Package events mirrors libs/transports/src/lib/invoice-events.types.ts and rpc-envelope.ts on
 // the Go side of a plain JSON contract -- this service can't import that TypeScript directly
 // (it's outside the pnpm/Nx workspace). Keep both in sync by hand when either changes; see
-// docs/invoice-kafka-producer.md for the agreed wire shape.
+// docs/04-kafka-mail/04-invoice-kafka-producer.md for the agreed wire shape.
 package events
 
 import "encoding/json"

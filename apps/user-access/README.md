@@ -14,7 +14,7 @@ Two modules:
   `isActive: false`, never a hard delete).
 
 `UserEntity` deliberately has no password field. Credential storage isn't this service's job — see
-[`docs/introducing-keycloak.md`](../../docs/introducing-keycloak.md) at the repo root for why, and
+[`docs/01-identity-keycloak/02-introducing-keycloak.md`](../../docs/01-identity-keycloak/02-introducing-keycloak.md) at the repo root for why, and
 what identity provider integration will eventually change here.
 
 ## Running
